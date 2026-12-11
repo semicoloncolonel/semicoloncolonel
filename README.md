@@ -5,7 +5,7 @@ I maintain two sources of Morphe patches that remove ads and block tracking in s
 | Source | Devices | Latest release | Install |
 |--------|---------|----------------|---------|
 | [Mobile Privacy Patches](https://github.com/semicoloncolonel/mobile-morphe-patches) | Phones | [![Latest release](https://img.shields.io/github/v/release/semicoloncolonel/mobile-morphe-patches?label=release&color=4f46e5)](https://github.com/semicoloncolonel/mobile-morphe-patches/releases/latest) | [Add to Morphe Manager](https://morphe.software/add-source?github=semicoloncolonel/mobile-morphe-patches) |
-| [TV Stream Patches](https://github.com/semicoloncolonel/tv-morphe-patches) | Android TV | [![Latest release](https://img.shields.io/github/v/release/semicoloncolonel/tv-morphe-patches?label=release&color=14b8a6)](https://github.com/semicoloncolonel/tv-morphe-patches/releases/latest) | [Add to Morphe Manager](https://morphe.software/add-source?github=semicoloncolonel/tv-morphe-patches) |
+| [TV Stream Patches](https://github.com/semicoloncolonel/tv-morphe-patches) | Android TV | [![Latest release](https://img.shields.io/github/v/release/semicoloncolonel/tv-morphe-patches?label=release&color=14b8a6)](https://github.com/semicoloncolonel/tv-stream-patches/releases/latest) | [Add to Morphe Manager](https://morphe.software/add-source?github=semicoloncolonel/tv-stream-patches) |
 
 Open the install link on the device that has Morphe Manager. To patch phone and Android TV apps in one copy of Morphe Manager, add both sources.
 
